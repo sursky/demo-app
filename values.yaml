@@ -1,0 +1,13 @@
+replicaCount: 1
+
+image:
+  repository: valeraka/demo-app
+  tag: "1.0"
+  pullPolicy: IfNotPresent
+
+containerPort: 8080
+
+service:
+  type: NodePort
+  port: 8080
+  nodePort: 30080
